@@ -49,22 +49,23 @@ summary{cursor:pointer;font-weight:600}details p{color:var(--mut);margin:10px 0 
 .cta{text-align:center;background:linear-gradient(180deg,var(--card),var(--bg));border:1px solid var(--bd);border-radius:22px;padding:50px 20px}
 footer{color:var(--mut);font-size:.85rem;padding:40px 0;border-top:1px solid var(--bd);margin-top:40px}
 footer p{margin:4px 0}
+a.fb{text-decoration:none;color:var(--tx);transition:.2s}a.fb:hover{border-color:var(--pri);transform:translateY(-3px)}
 </style>
 </head>
 <body>
 <div class="w">
 <nav>
   <a class="logo" href="#"><img src="favicon.svg" alt="">Nascimento<b>Dev</b></a>
-  <div class="links"><a href="#recursos">Recursos</a><a href="#instalar">Como instalar</a><a href="#duvidas">Dúvidas</a></div>
+  <div class="links"><a href="#recursos">Recursos</a><a href="#instalar">Como instalar</a><a href="#duvidas">Dúvidas</a><a href="#feedback">Feedback</a><a href="https://github.com/adriannascimentodev/hardware-monitor" target="_blank" rel="noopener">GitHub</a></div>
 </nav>
 
 <div class="hero">
   <div>
-    <span class="tag">Grátis · Windows 10 e 11 · sem anúncios</span>
+    <span class="tag">Grátis · código aberto · Windows 10 e 11</span>
     <h1>Seu PC inteiro em <span>seis círculos</span>.</h1>
     <p class="lead">O NascimentoDev Hardware Monitor mostra rede, RAM, CPU, GPU e discos em tempo real numa janelinha leve. Ele também liga uma VPN grátis e bloqueia anúncios no PC inteiro com um clique.</p>
-    <a class="btn" href="download/NascimentoDev-Hardware-Monitor.zip" download>⬇ Baixar grátis</a>
-    <p class="mini">Versão 1.0 · 20 KB · não pede cadastro</p>
+    <a class="btn" href="https://github.com/adriannascimentodev/hardware-monitor/releases/latest/download/NascimentoDev-Hardware-Monitor.zip">⬇ Baixar grátis</a>
+    <p class="mini">Versão 1.0 · 20 KB · não pede cadastro · <span class="dlc"></span> · <a href="https://github.com/adriannascimentodev/hardware-monitor" target="_blank" rel="noopener">ver o código no GitHub</a></p>
   </div>
   <div class="app" aria-hidden="true">
     <div class="top"><img src="favicon.svg" alt="">NascimentoDev <i>// hardware monitor</i></div>
@@ -114,24 +115,41 @@ footer p{margin:4px 0}
 <section id="duvidas"><div class="w">
   <h2>Dúvidas</h2>
   <p class="sub">&nbsp;</p>
-  <details><summary>É grátis mesmo?</summary><p>Sim. Sem anúncios, sem cadastro e sem versão paga.</p></details>
+  <details><summary>É grátis mesmo? Por que existe?</summary><p>Sim, e o código é aberto (licença MIT). É um programinha que a NascimentoDev fez para mostrar o próprio trabalho: se você gostou, conheça o <a href="/">portfólio</a> e os sites que a gente faz.</p></details>
   <details><summary>Onde fica o servidor da VPN?</summary><p>A VPN usa a rede gratuita Cloudflare WARP, que conecta você sozinha ao servidor da Cloudflare mais perto (no Brasil, normalmente São Paulo ou Rio de Janeiro). O programa mostra qual servidor está em uso. A versão grátis do WARP não deixa escolher outro país.</p></details>
   <details><summary>A VPN deixa a internet mais lenta?</summary><p>Quase nada, porque o servidor fica perto de você. Às vezes até melhora, dependendo da sua operadora.</p></details>
   <details><summary>O bloqueador tira anúncio do YouTube?</summary><p>Não. Ele funciona por DNS, e o YouTube entrega os anúncios pelo mesmo endereço dos vídeos. Nos outros sites, apps e jogos, ele bloqueia a maior parte dos anúncios e rastreadores.</p></details>
   <details><summary>Por que pede permissão de administrador?</summary><p>Só em três momentos: instalar a VPN, ligar o bloqueador e desligar o bloqueador, porque trocar o DNS é uma configuração do Windows. Monitorar o PC não pede nada.</p></details>
-  <details><summary>É seguro?</summary><p>O programa é um script aberto em PowerShell: dá para ler todo o código no próprio arquivo. A VPN é baixada direto do site oficial da Cloudflare e o programa confere a assinatura digital antes de instalar.</p></details>
+  <details><summary>É seguro?</summary><p>O programa é de código aberto: todo o código está no <a href="https://github.com/adriannascimentodev/hardware-monitor" target="_blank" rel="noopener">GitHub</a> e também dentro do próprio arquivo, para você ler antes de rodar. A VPN é baixada direto do site oficial da Cloudflare e o programa confere a assinatura digital antes de instalar.</p></details>
+</div></section>
+
+<section id="feedback"><div class="w">
+  <h2>Feedback</h2>
+  <p class="sub">É um projeto pequeno: sua opinião decide o que entra na próxima versão.</p>
+  <div class="grid">
+    <a class="card fb" href="https://github.com/adriannascimentodev/hardware-monitor/issues/new?template=bug.yml" target="_blank" rel="noopener"><div class="ic">🐞</div><h3>Achei um problema</h3><p>Conte o que aconteceu (precisa de conta no GitHub, é grátis).</p></a>
+    <a class="card fb" href="https://github.com/adriannascimentodev/hardware-monitor/issues/new?template=ideia.yml" target="_blank" rel="noopener"><div class="ic">💡</div><h3>Tenho uma ideia</h3><p>Sugira um recurso. As ideias ficam públicas e dá para votar com 👍.</p></a>
+    <a class="card fb" href="https://wa.me/5598984450784?text=Oi!%20Tenho%20um%20feedback%20sobre%20o%20Hardware%20Monitor%3A%20" target="_blank" rel="noopener"><div class="ic">💬</div><h3>Prefiro falar direto</h3><p>Mande sua opinião pelo WhatsApp, sem cadastro.</p></a>
+    <a class="card fb" href="https://github.com/adriannascimentodev/hardware-monitor" target="_blank" rel="noopener"><div class="ic">⭐</div><h3>Gostei!</h3><p>Deixe uma estrela no GitHub: ajuda o projeto a aparecer para mais gente.</p></a>
+  </div>
 </div></section>
 
 <div class="w"><div class="cta">
   <h2>Experimente agora</h2>
-  <p class="sub">Grátis, leve e sem cadastro.</p>
-  <a class="btn" href="download/NascimentoDev-Hardware-Monitor.zip" download>⬇ Baixar o Hardware Monitor</a>
+  <p class="sub">Grátis, leve, sem cadastro e de código aberto. <span class="dlc"></span></p>
+  <a class="btn" href="https://github.com/adriannascimentodev/hardware-monitor/releases/latest/download/NascimentoDev-Hardware-Monitor.zip">⬇ Baixar o Hardware Monitor</a>
 </div>
 
 <footer>
-  <p>© NascimentoDev — Hardware Monitor. Feito por NascimentoDev.</p>
+  <p>© NascimentoDev — Hardware Monitor, código aberto sob licença MIT. Feito por <a href="/">NascimentoDev</a>.</p>
   <p>Cloudflare e WARP são marcas da Cloudflare, Inc. AdGuard é marca da AdGuard Software Ltd. Este programa não é afiliado a essas empresas.</p>
 </footer>
 </div>
+<script>
+fetch("https://api.github.com/repos/adriannascimentodev/hardware-monitor/releases").then(r=>r.json()).then(rs=>{
+ let n=0;rs.forEach(r=>r.assets.forEach(a=>n+=a.download_count));
+ if(n>0)document.querySelectorAll(".dlc").forEach(e=>e.textContent=n.toLocaleString("pt-BR")+(n==1?" download":" downloads"));
+}).catch(()=>{});
+</script>
 </body>
 </html>
